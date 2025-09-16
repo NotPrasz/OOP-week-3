@@ -1,0 +1,44 @@
+1. Jelaskan multidimensional arrays dan berikan contoh
+
+Multidimensional array adalah array yang memiliki lebih dari satu dimensi (seperti tabel atau matriks).
+Contoh paling umum adalah array dua dimensi, yaitu array yang terdiri dari baris dan kolom.
+
+Contoh dalam Java:
+
+int[][] matrix = {
+    {1, 2, 3},
+    {4, 5, 6},
+    {7, 8, 9}
+};
+// Mengakses elemen
+System.out.println(matrix[1][2]); // Output: 6
+
+2. Sebutkan dan jelaskan 13 method-method string dalam Java
+
+Berikut 13 method String yang umum digunakan:
+
+charAt(int index) → Mengambil karakter pada posisi tertentu.
+
+length() → Mengembalikan panjang string.
+
+substring(int beginIndex) → Mengambil substring mulai dari indeks tertentu sampai akhir.
+
+substring(int beginIndex, int endIndex) → Mengambil substring dari indeks beginIndex hingga endIndex-1.
+
+contains(CharSequence s) → Mengecek apakah string mengandung substring tertentu.
+
+concat(String str) → Menggabungkan dua string.
+
+replace(char oldChar, char newChar) → Mengganti karakter tertentu dalam string.
+
+split(String regex) → Memecah string menjadi array berdasarkan regex/pemisah.
+
+toLowerCase() → Mengubah seluruh karakter menjadi huruf kecil.
+
+toUpperCase() → Mengubah seluruh karakter menjadi huruf besar.
+
+trim() → Menghapus spasi di awal dan akhir string.
+
+equals(Object another) → Membandingkan dua string apakah sama.
+
+equalsIgnoreCase(String another) → Membandingkan dua string tanpa memperhatikan huruf besar/kecil.
